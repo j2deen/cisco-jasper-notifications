@@ -1,0 +1,18 @@
+# Core dependencies for the library
+# (intentionally minimal - library has no required dependencies)
+
+# Optional: Flask integration
+flask>=2.0.0
+
+# Optional: FastAPI integration
+fastapi>=0.95.0
+uvicorn[standard]>=0.20.0
+
+# Development dependencies
+pytest>=7.0.0
+pytest-cov>=4.0.0
+pytest-asyncio>=0.20.0
+black>=22.0.0
+flake8>=5.0.0
+mypy>=0.990
+isort>=5.10.0
